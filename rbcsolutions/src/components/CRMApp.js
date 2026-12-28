@@ -147,6 +147,9 @@ function AddLeadForm() {
             <option>New</option>
             <option>In Progress</option>
             <option>Paid</option>
+            <option>Completed</option>
+            <option>Not Interested</option>
+            <option>Follow Up</option>
           </select>
         </CrmField>
 
@@ -523,6 +526,9 @@ function EditLeadModal({ lead, onChange, onSave, onCancel }) {
               <option>New</option>
               <option>In Progress</option>
               <option>Paid</option>
+              <option>Completed</option>
+              <option>Not Interested</option>
+              <option>Follow Up</option>
             </select>
           </CrmField>
           <div className="crm-modal-actions">
