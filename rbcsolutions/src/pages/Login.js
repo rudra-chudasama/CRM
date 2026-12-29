@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
-const API = process.env.REACT_APP_API_URL;
+const API = "https://crm-1-lxnh.onrender.com/api";
 
 export default function Login() {
   const { loginSuccess } = useAuth();
